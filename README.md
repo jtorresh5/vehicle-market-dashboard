@@ -57,7 +57,9 @@ Open the application in your browser at http://localhost:8501.
 
 Deployment
 
-Deployment to Render is pending.
+The application is deployed on Render and is publicly accessible.
+
+[Launch Vehicle Market Dashboard](https://vehicle-market-dashboard-fc25.onrender.com)
 
 Author
 
